@@ -5,8 +5,10 @@
 By **Kabilan Ramachandran** — FP&A Analyst / Senior Accountant · MSc Business Analysis · CIMA in progress (Management Case Study level) · 7+ years UAE & Sri Lanka finance
 Category: FP&A & Forecasting · Tools: Python, pandas
 
+> **Dashboard first** — the story in one view, detail below.
+
 ![13-Week Rolling Cash-Flow Forecast — dashboard summary from sample data](outputs/dashboard.png)
-*Dashboard computed from this project's synthetic sample data by running the code — KPI cards, chart and detail view. Not real company results.*
+*The dashboard above is computed from this project's synthetic sample data — not real company results.*
 
 ![13-Week Rolling Cash-Flow Forecast — chart from sample data](outputs/chart.png)
 *Chart computed from this project's synthetic sample data by running the code — not real company results.*
